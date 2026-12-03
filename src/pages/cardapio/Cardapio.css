@@ -1,0 +1,40 @@
+body {
+  background-color: #f9f6f2;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.cardapio-page,
+.lanche-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+.cardapio-banner,
+.lanche-banner {
+  background-color: #9e5a2b;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cardapio-banner h1,
+.lanche-banner h1 {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.cardapio-banner p,
+.lanche-banner p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #f3e5d8;
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+}

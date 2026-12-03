@@ -1,0 +1,337 @@
+.promocoes-pagina {
+    min-height: 100vh;
+    background: #fffaf5;
+    color: #392318;
+    padding-bottom: 56px;
+}
+.promocoes-hero {
+    padding: 62px 24px 58px;
+    text-align: center;
+    color: #fff;
+    background: radial-gradient(circle at 15% 20%, #bd7440 0, transparent 35%), linear-gradient(120deg, #713b20, #a65b2b);
+}
+.promocoes-etiqueta {
+    display: inline-block;
+    padding: 7px 13px;
+    border: 1px solid #ffffff70;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+.promocoes-hero h1 {
+    margin: 17px 0 9px;
+    font-size: clamp(28px, 4vw, 43px);
+}
+.promocoes-hero p {
+    margin: 0;
+    color: #f8e9dd;
+    font-size: 16px;
+}
+.promocoes-conteudo {
+    width: min(1120px, calc(100% - 40px));
+    margin: 38px auto 0;
+}
+.promocoes-titulo-linha {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+.promocoes-titulo-linha h2 {
+    margin: 0 0 5px;
+    font-size: 27px;
+}
+.promocoes-titulo-linha p {
+    margin: 0;
+    color: #8b7769;
+}
+.promocoes-contagem {
+    color: #985326;
+    font-size: 13px;
+    font-weight: 700;
+    background: #f7e9dc;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+.promocoes-filtros {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+.promocoes-busca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+    padding: 0 15px;
+    background: white;
+    border: 1px solid #eaded4;
+    border-radius: 10px;
+    color: #9a6746;
+}
+.promocoes-busca span {
+    font-size: 25px;
+}
+.promocoes-busca input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    padding: 14px 0;
+    color: #392318;
+    background: transparent;
+}
+.promocoes-categoria {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 12px;
+    background: white;
+    border: 1px solid #eaded4;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #806a5a;
+}
+.promocoes-categoria select {
+    border: 0;
+    outline: 0;
+    padding: 13px 3px;
+    background: transparent;
+    color: #392318;
+    font: inherit;
+    font-weight: 700;
+}
+.promocoes-grade {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+.promocao-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #eee2d8;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #58351b0c;
+    transition: transform .2s, box-shadow .2s;
+}
+.promocao-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px #58351b16;
+}
+.promocao-imagem-area {
+    position: relative;
+    height: 220px;
+    background: #f1e6dc;
+}
+.promocao-imagem-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.promocao-selo {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    padding: 8px 12px;
+    border-radius: 7px;
+    background: #d83b2d;
+    color: white;
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 0 3px 9px #0002;
+}
+.promocao-card-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    padding: 20px;
+}
+.promocao-categoria {
+    color: #a45e30;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+}
+.promocao-card h3 {
+    margin: 6px 0 8px;
+    font-size: 22px;
+}
+.promocao-descricao {
+    margin: 0 0 9px;
+    color: #715d50;
+    line-height: 1.5;
+}
+.promocao-ingredientes {
+    margin: 0;
+    color: #806f62;
+    font-size: 13px;
+    line-height: 1.5;
+}
+.promocao-ingredientes strong {
+    color: #574335;
+}
+.promocao-precos {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 17px;
+}
+.preco-original {
+    color: #9d928a;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+.promocao-precos > strong {
+    color: #27804b;
+    font-size: 25px;
+}
+.promocao-desconto {
+    width: 100%;
+    color: #27804b;
+    font-size: 12px;
+    font-weight: 700;
+}
+.promocao-validade {
+    margin: 13px 0 16px;
+    color: #88776b;
+    font-size: 12px;
+}
+.promocao-botao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: auto;
+    padding: 13px 15px;
+    border: 0;
+    border-radius: 9px;
+    background: #a95c2c;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background .2s;
+}
+.promocao-botao:hover {
+    background: #85451f;
+}
+.promocao-botao span {
+    font-size: 20px;
+}
+.promocoes-mensagem {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 0 0 22px;
+    padding: 15px 45px 15px 17px;
+    border: 1px solid #cce5d3;
+    border-radius: 10px;
+    background: #eff9f1;
+    color: #245c35;
+}
+.promocoes-mensagem p {
+    flex: 1;
+    margin: 0;
+}
+.promocoes-mensagem button:not(.mensagem-fechar), .promocoes-vazio button {
+    padding: 9px 13px;
+    border: 0;
+    border-radius: 7px;
+    background: #287b46;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+.promocoes-mensagem .mensagem-fechar {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    border: 0;
+    background: transparent;
+    color: #245c35;
+    font-size: 23px;
+    cursor: pointer;
+}
+.promocoes-vazio {
+    padding: 55px 20px;
+    text-align: center;
+    border: 1px dashed #decbbb;
+    border-radius: 14px;
+    background: #fff;
+}
+.promocoes-vazio > span {
+    font-size: 42px;
+}
+.promocoes-vazio h3 {
+    margin: 10px 0 7px;
+}
+.promocoes-vazio p {
+    color: #88776b;
+}
+.promocoes-voltar {
+    margin-top: 28px;
+}
+.promocoes-voltar a {
+    color: #995328;
+    text-decoration: none;
+    font-weight: 700;
+}
+@media (max-width: 700px) {
+    .promocoes-hero {
+        padding: 45px 18px;
+    }
+    .promocoes-conteudo {
+        width: min(100% - 28px, 540px);
+        margin-top: 28px;
+    }
+    .promocoes-filtros {
+        flex-direction: column;
+    }
+    .promocoes-categoria {
+        justify-content: space-between;
+    }
+    .promocoes-grade {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .promocao-imagem-area {
+        height: 205px;
+    }
+    .promocoes-titulo-linha h2 {
+        font-size: 23px;
+    }
+}
+.promocoes-vazio {
+    display: block;
+}
+.promocoes-vazio button:hover {
+    background: #1f6338;
+}
+.promocoes-mensagem {
+    line-height: 1.5;
+}
+@media (max-width: 420px) {
+    .promocoes-titulo-linha {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .promocoes-contagem {
+        align-self: flex-start;
+    }
+
+    .promocoes-mensagem {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

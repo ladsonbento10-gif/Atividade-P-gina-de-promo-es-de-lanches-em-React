@@ -1,0 +1,22 @@
+.autor-card {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.autor-card img {
+  border-radius: 50%;
+  border: 3px solid #f77f00;
+}
+.autor-card h2 {
+  color: #2b2d42;
+  margin: 0.75rem 0 0.5rem;
+}
+.autor-card p {
+  color: #555;
+  margin: 0.4rem 0;
+}

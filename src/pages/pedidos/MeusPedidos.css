@@ -1,0 +1,38 @@
+.pedidos-pagina{
+    min-height:calc(100vh - 72px);
+    display:grid;place-items:center;
+    padding:35px 18px;background:#fffaf5
+}
+.pedidos-card{
+    width:min(100%,520px);
+    padding:48px 28px;
+    text-align:center;
+    background:#fff;
+    border:1px solid #eee2d8;
+    border-radius:18px;
+    box-shadow:0 10px 35px #58351b0c
+}
+.pedidos-icone{
+    font-size:42px
+}
+.pedidos-card h1{
+    margin:14px 0 8px;
+    color:#392318
+}
+.pedidos-card p{
+    margin:0 0 22px;
+    color:#88776b;
+    line-height:1.6
+}
+.pedidos-card a{
+    display:inline-block;
+    padding:12px 20px;
+    border-radius:9px;
+    background:#a95c2c;
+    color:#fff;
+    text-decoration:none;
+    font-weight:800
+}
+.pedidos-card a:hover{
+    background:#85451f
+}

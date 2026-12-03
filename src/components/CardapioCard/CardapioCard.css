@@ -1,0 +1,91 @@
+.cardapio-produto-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #eee2d8;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 14px #58351b0b;
+    transition: transform .2s, box-shadow .2s;
+}
+.cardapio-produto-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px #58351b16;
+}
+.cardapio-produto-imagem {
+    height: 172px;
+    overflow: hidden;
+    background: #f1e6dc;
+}
+.cardapio-produto-imagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s;
+}
+.cardapio-produto-card:hover .cardapio-produto-imagem img {
+    transform: scale(1.04);
+}
+.cardapio-produto-conteudo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 14px;
+}
+.cardapio-produto-tamanho {
+    align-self: flex-start;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #f8ece2;
+    color: #985326;
+    font-size: 10px;
+    font-weight: 800;
+}
+.cardapio-produto-conteudo h2 {
+    margin: 9px 0 10px;
+    color: #392318;
+    font-size: 17px;
+    line-height: 1.25;
+}
+.cardapio-produto-ingredientes {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #806f62;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.cardapio-produto-ingredientes strong {
+    color: #574335;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+}
+.cardapio-produto-rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 15px;
+}
+.cardapio-produto-rodape strong {
+    color: #a45a2c;
+    font-size: 17px;
+}
+@media (max-width: 760px) {
+    .cardapio-produto-imagem {
+        height: 150px;
+    }
+
+    .cardapio-produto-conteudo {
+        padding: 12px;
+    }
+}
+@media (max-width: 500px) {
+    .cardapio-produto-imagem {
+        height: 190px;
+    }
+}
